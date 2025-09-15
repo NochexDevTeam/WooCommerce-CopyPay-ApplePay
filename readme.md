@@ -20,12 +20,7 @@ it easy for your customers to use and for you to get paid, and we back that up w
 
 = Key Features =
 * Quick and seamless integration into the WooCommerce checkout page.
-* Accept all major credit cards.
-* Prevent Fraud - use 3D Secure, 3D Secure is a standard developed by the card schemes - Visa and MasterCard - to improve the security of Internet payments.
-* Risk Management - Our gateway is PCI Level 1 compliant.
-* Automatically Update Orders - Use APC (Automatic Payment Confirmation) to update orders when they have been paid for.
-* Mobile Payments - Mobile friendly interface for customers.
-* Customers are sent to the secure Nochex payments pages to make a payment.
+* Accepts Apple Pay Via Nochex Copy And Pay
 
 == Installation ==
 
@@ -43,13 +38,9 @@ To configure the plugin, go to **WooCommerce > Settings** from the left hand men
 __*You can select the radio button next to this option to make it the default gateway.*__
 
 * ** Enable/Disable** - check the box to enable Nochex.
-* ** Title** - allows you to determine what your customers will see this payment option as on the checkout page.  
-* ** Checkout Message** - controls the message that appears under the payment fields on the checkout page. Here you can list the types of cards you accept. 
-* ** Nochex Merchant ID/Email** - enter your Nochex account email address or Merchant ID. 
-* ** Hide Billing Details** - optional feature, if enabled the billing address details will be hidden when the customer is sent to Nochex.
-* ** Nochex Test Mode** - check to enable Nochex test mode, uncheck to enable LIVE transactions.  
-* ** Debug Log** - a log will be kept of all important information regarding Nochex usage, e.g. customer sent to Nochex, whether or not APC has passed etc.
-* ** Save Changes.** 
+* ** Entity Id ** - Required in order to process payments (Provided By Nochex).
+* ** Bearer Token ** - Required in order to process payments (Provided By Nochex).
+
 
 == Changelog ==
 
