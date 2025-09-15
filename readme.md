@@ -53,43 +53,12 @@ __*You can select the radio button next to this option to make it the default ga
 
 == Changelog ==
 
-= 2.3 =
+= 1.5 =
 
 * Bug Fixes *
 
-- Removed References to external resources
+- Added APC / Callback functionlity
 - Updated WordPress and WooCommerce references.
-- Updated and Validated Input sent to Nochex, and data returned.
+- Updated logging functionality
 
-= 2.2 =
 
-* Update - Fixed the product amount that was passed through to the payment page (Had been missing the Tax amount) Total amount was passed through correctly.
-
-* Bug Fixes *
-
-- If woocommerce was disabled then the Nochex module would produce an error message // Resolved
-- Data collected about an order were using old / depreciated functions // Resolved
-- APC / Callback - Optional_2 would show an error message if no value was returned // Resolved
-
-= 2.1 =
-
-* Update - Added Billing and Delivery Country Field to pre-populate the Billing and Delivery Country on the payment page*
-
-= 2 =
-
-* New Features and Settings *
-
-- Detailed Product Information - Show a table structure on the payments page with details of products ordered.
-- Callback - Use our callback functionality which works in a similar way to our APC. For more details checkout our <a href="https://support.nochex.com/">support system</a> If you would like to use this feature please contact us so we can able this on your Nochex account.
-- Show Postage - Show postage separately to the Total on the Nochex Payment Page.
-
-* Fixes *
-Some minor updates to the APC system to ensure the module is TLS 1.2 ready.
-
-= 0.1 =
-* First Release.
-
-== Upgrade Notice ==
-
-= 0.1 =
-* First Release.
