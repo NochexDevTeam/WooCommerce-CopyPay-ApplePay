@@ -194,6 +194,20 @@ class wc_nochexapppay extends WC_Payment_Gateway {
 		
 		session_start();
 
+
+		?>
+			<style>
+			p.woocommerce-notice, p.woocommerce-thankyou-order-received, p.woocommerce-notice-success {
+				display:none !important;
+			}
+
+			table.woocommerce-table--order-details >tfoot {
+				display: none !important;
+			}
+			</style>
+		<?php
+
+
 		if ($successVal == "1") {
 		
 		 ?>
